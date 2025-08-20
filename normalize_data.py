@@ -34,3 +34,4 @@ for file in os.listdir(input_dir):
     # Salvar em parquet
     df.to_parquet(output_path, index=False)
     print(f"Arquivo {file} normalizado e salvo como {output_path}")
+ 
